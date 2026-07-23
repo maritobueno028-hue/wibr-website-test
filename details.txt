@@ -34,9 +34,9 @@ Target Audience:
 - Businesses needing custom web solutions
 
 Contact Information:
-- Development Inquiries: development@wibr.com
-- Marketing Inquiries: marketing@wibr.com
-- Website: https://wibr.com (when deployed)
+- Development Inquiries: development@wibr.pro
+- Marketing Inquiries: marketing@wibr.pro
+- Website: https://wibr.pro
 
 Service Highlights:
 - Fast-launch projects

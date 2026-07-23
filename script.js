@@ -8,6 +8,15 @@ const languageToggle = document.querySelector('[data-language-toggle]');
 const languageLabel = document.querySelector('[data-language-label]');
 const themeMeta = document.querySelector('meta[name="theme-color"]');
 
+const storage = {
+  get(key) {
+    try { return localStorage.getItem(key); } catch { return null; }
+  },
+  set(key, value) {
+    try { localStorage.setItem(key, value); } catch {}
+  }
+};
+
 const translations = {
   en: {
     skip: 'Skip to content', navServices: 'Services', navWork: 'Work', navProcess: 'Process', navTeam: 'Team', consultation: 'Book a consultation',
@@ -33,11 +42,12 @@ const translations = {
 
 function applyTheme(theme) {
   root.dataset.theme = theme;
-  localStorage.setItem('wibrTheme', theme);
+  storage.set('wibrTheme', theme);
   if (themeMeta) themeMeta.content = theme === 'dark' ? '#11110f' : '#f5f3ee';
   if (themeToggle) {
     themeToggle.setAttribute('aria-pressed', String(theme === 'dark'));
-    themeToggle.querySelector('span').textContent = theme === 'dark' ? '\u2600' : '\u263e';
+    const themeIcon = themeToggle.querySelector('span');
+    if (themeIcon) themeIcon.textContent = theme === 'dark' ? '\u2600' : '\u263e';
   }
 }
 
@@ -49,13 +59,13 @@ function setLanguage(language) {
     if (value) node.textContent = value;
   });
   if (languageLabel) languageLabel.textContent = language.toUpperCase();
-  localStorage.setItem('wibrLanguage', language);
+  storage.set('wibrLanguage', language);
 }
 
-const savedTheme = localStorage.getItem('wibrTheme');
+const savedTheme = storage.get('wibrTheme');
 const preferredTheme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
 applyTheme(savedTheme || preferredTheme);
-setLanguage(localStorage.getItem('wibrLanguage') || 'en');
+setLanguage(storage.get('wibrLanguage') || 'en');
 
 themeToggle?.addEventListener('click', () => applyTheme(root.dataset.theme === 'dark' ? 'light' : 'dark'));
 languageToggle?.addEventListener('click', () => setLanguage(root.lang === 'en' ? 'mt' : 'en'));
@@ -99,6 +109,7 @@ const form = document.querySelector('[data-booking-form]');
 const formStatus = document.querySelector('[data-form-success]');
 if (form && formStatus) {
   const redirect = form.querySelector('input[name="_next"]');
+  const submitButton = form.querySelector('[data-submit-button]');
   if (redirect && location.protocol.startsWith('http')) redirect.value = new URL('booking.html?submitted=1', location.href).href;
 
   if (new URLSearchParams(location.search).get('submitted') === '1') {
@@ -117,6 +128,7 @@ if (form && formStatus) {
       (missing || email).focus();
       return;
     }
+    if (submitButton) submitButton.disabled = true;
     formStatus.hidden = false;
     formStatus.textContent = 'Sending your consultation request...';
   });

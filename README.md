@@ -14,7 +14,7 @@ Static, responsive website for WIBR.
 
 ## Before Launch
 
-1. Confirm that `development@wibr.com` and `marketing@wibr.com` are the intended inboxes.
+1. Confirm that `development@wibr.pro` and `marketing@wibr.pro` are the intended inboxes.
 2. Confirm ownership of the configured Formspree form.
 3. Confirm the production canonical URL remains `https://wibr.pro/`.
 4. Review the Maltese copy with a native speaker before publishing if legal or high-trust accuracy matters.
