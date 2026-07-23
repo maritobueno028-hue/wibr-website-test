@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="WIBR">
+  <rect width="64" height="64" rx="16" fill="#09090a"/>
+  <!-- Triangle outline -->
+  <path d="M 32 12 L 52 52 L 12 52 Z" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linejoin="round"/>
+  <!-- Top circle node -->
+  <circle cx="32" cy="22" r="1.8" fill="none" stroke="#ffffff" stroke-width="1"/>
+  <!-- Left circle node -->
+  <circle cx="22" cy="42" r="1.8" fill="none" stroke="#ffffff" stroke-width="1"/>
+  <!-- Top connector line -->
+  <line x1="32" y1="24" x2="32" y2="32" stroke="#ffffff" stroke-width="1" stroke-linecap="round"/>
+  <!-- Bent connector to left -->
+  <path d="M 32 32 L 32 37 L 22 37 L 22 40" fill="none" stroke="#ffffff" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Right connector line -->
+  <line x1="32" y1="32" x2="42" y2="32" stroke="#ffffff" stroke-width="1" stroke-linecap="round"/>
+  <!-- Rotated square/connector on right -->
+  <g transform="translate(48, 28) rotate(25)">
+    <rect x="-3.5" y="-2.2" width="7" height="4.4" fill="none" stroke="#ffffff" stroke-width="1" rx="0.5"/>
+  </g>
+</svg>

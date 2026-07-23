@@ -1,0 +1,65 @@
+WIBR - Business Details & Local Presence
+==========================================
+
+Business Name: WIBR
+Tagline: Where Ideas Become Real
+Description: Refined websites, marketing systems and automation built with clarity, speed and precision for ambitious teams.
+
+Core Services:
+- Software Development
+- Web Design & Development
+- Marketing Systems & Automation
+- Digital Experience Design
+- Web Apps & Portals
+- CRM & Automation Solutions
+
+Business Focus Areas:
+1. Software Development - Custom websites, web apps, internal portals, dashboards and lean digital products
+2. Marketing Systems - Conversion pages, campaign tracking, CRM flows, analytics and customer acquisition tools
+3. Automation & AI - Automated reports, lead routing, internal assistants and repeatable workflows
+4. Digital Experience - UX structure, interface design, content architecture and accessible user journeys
+
+Brand Values:
+- Clarity: Clear communication and transparent processes
+- Speed: Fast implementation and rapid deployment
+- Precision: Detailed attention to technical excellence
+- Innovation: Modern technology and forward-thinking solutions
+- Accessibility: User-centered and inclusive design
+
+Target Audience:
+- Ambitious founders and entrepreneurs
+- Growing technology companies
+- Organizations seeking digital transformation
+- Teams requiring marketing automation
+- Businesses needing custom web solutions
+
+Contact Information:
+- Development Inquiries: development@wibr.com
+- Marketing Inquiries: marketing@wibr.com
+- Website: https://wibr.com (when deployed)
+
+Service Highlights:
+- Fast-launch projects
+- Clear strategic planning
+- Mobile-first approach
+- Professional consultation
+- End-to-end digital solutions
+- Proven expertise in web technologies
+
+Technology Stack:
+- Modern web frameworks
+- Cloud-based solutions
+- Responsive design
+- Scalable architecture
+- SEO-optimized delivery
+- Accessibility compliance (WCAG)
+
+Business Model:
+- Project-based consulting
+- Custom development services
+- Marketing system implementation
+- Automation consulting
+- Full-stack digital solutions
+
+Brand Promise:
+WIBR transforms business ideas into polished digital products with clarity and confidence, helping teams launch faster with professional, user-focused solutions.

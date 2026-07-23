@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f3ee">
+  <meta name="description" content="Book a consultation with WIBR for a website, digital product, marketing system or automation project.">
+  <meta name="robots" content="index, follow">
+  <title>Book a Consultation | WIBR</title>
+  <link rel="canonical" href="https://wibr.pro/booking.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header is-scrolled" data-header>
+    <div class="container header-shell">
+      <a class="brand" href="index.html" aria-label="WIBR home"><img src="assets/2.svg" alt="WIBR"></a>
+      <nav class="header-links" aria-label="Primary navigation"><a href="index.html#services">Services</a><a href="index.html#work">Work</a><a href="index.html#process">Process</a><a href="index.html#team">Team</a></nav>
+      <div class="header-actions"><button class="theme-toggle icon-button" type="button" data-theme-toggle aria-label="Switch color theme" title="Switch color theme"><span aria-hidden="true">&#9790;</span></button><a class="button button-small button-dark desktop-cta" href="mailto:development@wibr.com">Email us</a><button class="nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" data-nav-toggle><span></span><span></span></button></div>
+    </div>
+    <nav class="mobile-nav" aria-label="Mobile navigation" data-mobile-nav><a href="index.html#services">Services</a><a href="index.html#work">Work</a><a href="index.html#process">Process</a><a href="mailto:development@wibr.com">Email us</a></nav>
+  </header>
+
+  <main id="main" class="booking-page">
+    <section class="booking-hero">
+      <img src="assets/wibr-abstract-hero.webp" alt="" aria-hidden="true">
+      <div class="container booking-heading"><p class="eyebrow">Start with clarity</p><h1>Tell us what you want to move forward.</h1><p>Share the essentials. We will review the request and reply with a practical next step, usually within two working days.</p></div>
+    </section>
+    <section class="booking-content">
+      <div class="container booking-layout">
+        <aside class="booking-aside reveal">
+          <p class="eyebrow">What happens next</p>
+          <ol><li><span>01</span><div><strong>We review the brief</strong><p>We check the goal, constraints and fit.</p></div></li><li><span>02</span><div><strong>We recommend a route</strong><p>You receive the clearest next step, not a generic sales pitch.</p></div></li><li><span>03</span><div><strong>We scope together</strong><p>If there is a fit, we define deliverables, timing and investment.</p></div></li></ol>
+          <div class="contact-note"><span>Prefer email?</span><a href="mailto:development@wibr.com">development@wibr.com</a><a href="mailto:marketing@wibr.com">marketing@wibr.com</a></div>
+        </aside>
+        <section class="booking-card reveal" aria-label="Consultation form">
+          <form class="booking-form" data-booking-form novalidate action="https://formspree.io/f/mqevyyya" method="POST" accept-charset="UTF-8">
+            <input type="hidden" name="_subject" value="New consultation enquiry from WIBR website">
+            <input type="hidden" name="_next" value="booking.html?submitted=1">
+            <div class="form-row"><label>Full name<input type="text" name="fullName" autocomplete="name" required></label><label>Company name<input type="text" name="companyName" autocomplete="organization"></label></div>
+            <div class="form-row"><label>Email address<input type="email" name="email" autocomplete="email" required></label><label>Mobile number<input type="tel" name="mobile" autocomplete="tel" inputmode="tel" placeholder="+356 7900 0000"></label></div>
+            <div class="form-row"><label>Type of request<select name="requestType" required><option value="">Select one</option><option>Website or digital product</option><option>Marketing system</option><option>Automation</option><option>Not sure yet</option></select></label><label>Preferred timeline<select name="timeline" required><option value="">Select one</option><option>As soon as practical</option><option>Within 1-3 months</option><option>Within 3-6 months</option><option>Exploring options</option></select></label></div>
+            <label>Estimated investment<select name="budget" required><option value="">Select a range</option><option>Under EUR 2,500</option><option>EUR 2,500-5,000</option><option>EUR 5,000-10,000</option><option>EUR 10,000+</option><option>Not defined yet</option></select></label>
+            <label>What would a successful outcome look like?<textarea name="details" placeholder="Describe the problem, audience and result you want." required></textarea></label>
+            <label class="consent-row"><input type="checkbox" name="consent" required><span>I agree that WIBR may use these details to respond to my enquiry.</span></label>
+            <p class="form-note">Your information is used only to assess and respond to this enquiry.</p>
+            <button class="button button-dark" type="submit">Send consultation request</button>
+            <p class="form-success" data-form-success hidden aria-live="polite"></p>
+          </form>
+        </section>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="container footer-bottom"><small>&copy; <span data-year></span> WIBR. All rights reserved.</small><a href="index.html">Back to home</a></div></footer>
+  <script src="script.js" defer></script>
+</body>
+</html>
